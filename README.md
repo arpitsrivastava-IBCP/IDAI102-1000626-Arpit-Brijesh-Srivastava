@@ -104,31 +104,31 @@ The application includes a Python Turtle Graphics eco-leaf artwork feature linke
 
 The main interface provides access to purchase recording, sustainability tips, and the monthly dashboard.
 
-![ShopImpact Main Dashboard](screenshots/01-dashboard.webp)
+![ShopImpact Main Dashboard](screenshots/01-dashboard.webp.png)
 
 ### 2. Recording a Purchase
 
 Users can enter purchase details and receive confirmation along with the estimated carbon impact.
 
-![Purchase Recorded](screenshots/02-purchase-recorded.webp)
+![Purchase Recorded](screenshots/02-purchase-recorded.webp.png)
 
 ### 3. Greener Alternatives and Monthly Analytics
 
 The application displays sustainable alternatives alongside monthly spending and carbon footprint visualisations.
 
-![Monthly Dashboard](screenshots/03-monthly-dashboard.webp)
+![Monthly Dashboard](screenshots/03-monthly-dashboard.webp.png)
 
 ### 4. Eco Badges and Turtle Graphics
 
 Users can view achievement requirements and track their progress towards unlocking sustainability rewards.
 
-![Eco Badges and Turtle Graphics](screenshots/04-badges-and-turtle.webp)
+![Eco Badges and Turtle Graphics](screenshots/04-badges-and-turtle.webp.png)
 
 ### 5. Data Management and Accessibility
 
 Users can manage recorded purchases, export reports, and enable High Contrast Mode.
 
-![Data Management and Accessibility](screenshots/05-data-management.webp)
+![Data Management and Accessibility](screenshots/05-data-management.webp.png)
 
 ## Carbon Footprint Calculation
 
